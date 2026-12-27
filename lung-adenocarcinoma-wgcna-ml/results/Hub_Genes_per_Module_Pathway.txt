@@ -1,0 +1,13 @@
+Module	PathwayID	Pathway	Gene	kME
+4	hsa04270	Vascular smooth muscle contraction	6943	0.909
+4	hsa04270	Vascular smooth muscle contraction	5348	0.892
+2	hsa03030	DNA replication	10606	0.9205
+2	hsa03030	DNA replication	4085	0.8856
+1	hsa04141	Protein processing in endoplasmic reticulum	1213	0.9244
+1	hsa04141	Protein processing in endoplasmic reticulum	51614	0.9173
+7	hsa04141	Protein processing in endoplasmic reticulum	54900	0.8993
+7	hsa04141	Protein processing in endoplasmic reticulum	939	0.8884
+6	hsa04820	Cytoskeleton in muscle cells	1290	0.9175
+6	hsa04820	Cytoskeleton in muscle cells	1289	0.9141
+3	hsa03013	Nucleocytoplasmic transport	64844	0.8652
+3	hsa03013	Nucleocytoplasmic transport	23358	0.8407
